@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "919325042369",
+    "project_id": "ai-content-studio-26353",
+    "storage_bucket": "ai-content-studio-26353.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:919325042369:android:1fde3e2ab985a1b4ad9640",
+        "android_client_info": {
+          "package_name": "com.aicontentstudio.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBy7yIR4ZyEQUeOrR4RRgVInbPauhjBl5U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
